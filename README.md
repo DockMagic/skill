@@ -150,6 +150,7 @@ skills/dockmagic/
 ├── SKILL.md             Instructions for the agent
 └── scripts/
     └── dockmagic.pl     Bridge to DockMagic's helper
+plugins/dockmagic/       Edition for the Claude directory: instructions only, needs the MCP connection
 ```
 
 ### Skill or MCP?
