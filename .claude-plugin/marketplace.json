@@ -1,0 +1,12 @@
+{
+  "name": "dockmagic",
+  "owner": { "name": "DockMagic", "url": "https://dockmagic.app" },
+  "description": "DockMagic's skill for coding agents",
+  "plugins": [
+    {
+      "name": "dockmagic",
+      "source": "./",
+      "description": "Build Widgets and Dock looks for DockMagic from a description in chat. No MCP setup."
+    }
+  ]
+}
