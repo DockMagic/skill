@@ -29,6 +29,7 @@ There is no MCP server to register and no settings file to edit. Install the ski
 - [Security and privacy](#security-and-privacy)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
+- [License](#license)
 
 ## Features
 
@@ -192,3 +193,7 @@ Bug reports and pull requests are welcome. Before you open a pull request:
 4. Try the change with DockMagic open, and describe what you tested.
 
 For questions about the app itself, use the [feedback page](https://dockmagic.app/feedback).
+
+## License
+
+The code in this repository is available under the [MIT License](LICENSE). The DockMagic app is a separate product and isn't covered by it.

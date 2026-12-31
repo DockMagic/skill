@@ -4,5 +4,6 @@
   "description": "Build Widgets and Dock looks for DockMagic from a description in chat. No MCP setup.",
   "author": { "name": "DockMagic", "url": "https://dockmagic.app" },
   "homepage": "https://dockmagic.app",
-  "repository": "https://github.com/DockMagic/skill"
+  "repository": "https://github.com/DockMagic/skill",
+  "license": "MIT"
 }
