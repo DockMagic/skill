@@ -1,6 +1,6 @@
 ---
 name: dockmagic
-description: Build, change, test and publish Widgets and Dock looks (skins) for DockMagic, the macOS Dock app, on the user's own Mac, without any MCP setup. Use it whenever the user wants something on their DockMagic Dock ("make me a Widget that…", "add a water counter to my Dock", "make my Dock look like glass", in any language), wants to fix, undo, publish or delete a Widget or look they made, or asks whether their Mac is ready to build one. Not for Apple's own Dock, WidgetKit or Notification Center widgets, or for using DockMagic's built-in Widgets.
+description: Build, change, test and publish Widgets and Dock looks (skins) for DockMagic, the macOS Dock app, on the user's own Mac. Use it whenever the user wants something on their DockMagic Dock ("make me a Widget that…", "add a water counter to my Dock", "make my Dock look like glass", in any language), wants to fix, undo, publish or delete a Widget or look they made, or asks whether their Mac is ready to build one. Not for Apple's own Dock, WidgetKit or Notification Center widgets, or for using DockMagic's built-in Widgets.
 ---
 
 # DockMagic

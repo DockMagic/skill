@@ -15,7 +15,7 @@
 
 [DockMagic](https://dockmagic.app) is a macOS app that adds its own customizable Dock, with live Widgets, next to Apple's. This repository contains the agent skill that lets Claude Code, Codex and other coding agents build for it.
 
-There is no MCP server to register and no settings file to edit. Install the skill, start a new chat and ask:
+Install the skill, start a new chat and ask:
 
 > Build a DockMagic Widget that shows how many glasses of water I've had today and lets me add one from the popup.
 
@@ -35,7 +35,7 @@ There is no MCP server to register and no settings file to edit. Install the ski
 
 - **Widgets and Dock looks.** Create a tile with its popup, or restyle the whole Dock.
 - **The full workflow.** Scaffold, preview, test, build, undo and publish, all from the chat.
-- **No MCP setup.** The skill talks to the helper that ships inside DockMagic.
+- **One command to install.** The skill talks to the helper that ships inside DockMagic.
 - **No extra runtime.** The bridge is one script that uses the Perl included with macOS.
 - **You stay in control.** Permissions, refresh intervals, publishing and deleting always wait for your answer.
 - **Always in step with your app.** The agent reads its guide from the DockMagic version on your Mac.
@@ -45,7 +45,7 @@ There is no MCP server to register and no settings file to edit. Install the ski
 | | |
 | --- | --- |
 | **Mac** | Apple silicon, macOS 14 or later |
-| **DockMagic** | [Version 1.7 or later](https://dockmagic.app/download), open, with Premium or its free trial |
+| **DockMagic** | [Version 1.7 or later](https://dockmagic.app/download), open, with Premium or its [free trial](https://dockmagic.app/trial) (no payment card needed) |
 | **Agent** | Claude Code, Codex or another agent that supports skills and runs commands on your Mac |
 | **Build tools** | Apple's free Command Line Tools, or Xcode |
 
@@ -145,7 +145,7 @@ perl skills/dockmagic/scripts/dockmagic.pl dm_setup
 ### Repository layout
 
 ```text
-.claude-plugin/          Claude Code plugin and marketplace manifests
+.claude-plugin/          Claude plugin and marketplace manifests, and the icon
 skills/dockmagic/
 ├── SKILL.md             Instructions for the agent
 └── scripts/
@@ -154,16 +154,17 @@ skills/dockmagic/
 
 ### Skill or MCP?
 
-Both use the same tools. Choose the skill for the simplest setup. Choose [MCP](https://dockmagic.app/docs/build/connect-your-agent) if you want your agent to show DockMagic's questions as native forms, where the agent supports them. If you have both, the skill uses the MCP tools.
+They are two ways to connect your agent to the same tools. Choose the skill if you like to add abilities to your agent as skills. Choose [MCP](https://dockmagic.app/docs/build/connect-your-agent) if you want your agent to show DockMagic's questions as native forms, where the agent supports them. If you have both, the skill uses the MCP tools.
 
 ## Security and privacy
 
 - **Local bridge.** The script makes no network requests of its own. It only starts DockMagic's helper, which talks to the app on your Mac.
+- **What it runs.** Your agent runs `dockmagic.pl` with the Perl included with macOS. The script starts DockMagic's helper, uses `mdfind` to find DockMagic if it isn't in an Applications folder, and uses `getconf` to find your temporary folder. If DockMagic is closed, the agent may open it.
 - **Explicit approval.** A Widget has no network, calendar or notification access until you allow it. See [Data and permissions](https://dockmagic.app/docs/build/data-and-permissions).
-- **Secrets stay out of the chat.** You enter API keys in Terminal, and DockMagic stores them in your Keychain.
+- **Secrets stay out of the chat.** You enter API keys in Terminal, and DockMagic stores them in your Keychain. The one exception is your DockMagic license key, which you can give to the agent in the chat to activate Premium.
 - **Little left behind.** Preview images and permissions you refused are kept in your private temporary folder. Refusals expire after two hours.
 
-Your coding agent has its own data policy, which covers what you type in the chat and the code it writes.
+The DockMagic app is covered by [DockMagic's privacy policy](https://dockmagic.app/privacy). Your coding agent has its own data policy, which covers what you type in the chat and the code it writes.
 
 ## Troubleshooting
 

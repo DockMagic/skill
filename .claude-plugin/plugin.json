@@ -1,9 +1,11 @@
 {
   "name": "dockmagic",
-  "version": "1.0.0",
-  "description": "Build Widgets and Dock looks for DockMagic from a description in chat. No MCP setup.",
+  "displayName": "DockMagic",
+  "version": "1.0.1",
+  "description": "Build Widgets and Dock looks for DockMagic from a description in chat.",
   "author": { "name": "DockMagic", "url": "https://dockmagic.app" },
   "homepage": "https://dockmagic.app",
   "repository": "https://github.com/DockMagic/skill",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["dockmagic", "macos", "dock", "widgets", "swift"]
 }
